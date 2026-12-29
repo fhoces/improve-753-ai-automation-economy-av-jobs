@@ -1,0 +1,7 @@
+PASS printed Table 1 through our arithmetic gives Table 2 to the ten (2,196,942.0, 3,089,990.0)
+PASS T1 the rounded self-employed row is caught (2,197,342)
+PASS T2 swapped weights are caught
+PASS T3 dropping the self-employed is caught
+PASS T4 right code passes the Table 1 check
+PASS T4 wrong code fails the Table 1 check
+tests exit 0

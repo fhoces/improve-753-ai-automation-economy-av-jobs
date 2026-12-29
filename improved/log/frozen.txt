@@ -1,0 +1,68 @@
+Frozen note, study 753, "Artificial Intelligence, Automation, and the Economy", Executive Office of the President, December 2016
+[Public copy: local folder paths replaced by descriptions, and one heading says "report" for "paper", one quotation of the report shortened; nothing else changed.]
+Written before any number was computed from a BLS file. Clock (command date): Mon Dec 28 23:29:12 PST 2026
+
+MAIN NUMBER
+Box 1, page 17 of the report (embargoed copy saved in the census): [quotation shortened in the public copy] the CEA estimate of current
+US jobs that automated vehicles may threaten or substantially alter, 2.2 to 3.1 million. Both ends are targets: 2.2 million (low) and 3.1 million (high).
+Free intermediate targets: Table 2, page 19, total row "2,196,940 - 3,089,990"; Table 1, page 18, "# Total Jobs (BLS, May 2015)" for five
+occupations: 53-3021 168,620; 53-3033 826,510; 53-3032 1,678,280; 53-3022 505,560; 53-3041 180,960.
+
+MATCH RULE (in the brief's words)
+Within 4 percent in levels and the same direction; AND, when the number has one or two digits or the band would also pass a wrong variant
+or "no effect", it must round to the printed digits. Both conditions hold together. Here each end has two digits: the low end must lie in
+[2.112, 2.288] million AND round to 2.2 at one decimal; the high end in [2.976, 3.224] million AND round to 3.1.
+Table 1 employment, an intermediate check: exact equality for each of the five codes (the BLS release is the one the report names).
+
+THE CHAIN (Box 1 and Tables 1 and 2)
+For each of the five occupations: national employment TOT_EMP of the BLS OES, May 2015, times the low and the high replacement weight of
+Table 2. Add the self-employed drivers, 364,000 (Table 1 and 2, built by the authors from Hall and Krueger 2016 and Harris and Krueger 2015,
+footnote 30; the step from those papers to 364,000 is not described in full), times 0.90 and 1.0. Sum the six products for each end.
+No rounding of the products before the sum (choice C3).
+
+INPUTS
+I1 (needed, NOT on the disk): BLS Occupational Employment Statistics, national estimates, May 2015: file national_M2015_dl.xlsx inside
+   oesm15nat.zip, https://www.bls.gov/oes/special-requests/oesm15nat.zip (listed on https://www.bls.gov/oes/tables.htm). bls.gov refuses
+   scripts and no web archive may be used. Searched on 28 Dec 2026: the census project's data disk, its improvement folders and its
+   project folder, names oesm15*, *M2015*, *oes*2015*, all_data*2015*: only state tables of May 2015 found. -> "for the browser".
+I2 (stand-in A): BLS OES state tables, May 2015, state_M2015_dl.xlsx in oesm15st.zip, sha256 76fe0cb8a10397c79f19c4b197e8a9e6acc82d9fb9ef005f1521ef5112298f25,
+   copy in the improvement folder of census row 1241, whose SOURCES.tsv says "downloaded in a browser by the project lead (bls.gov refuses
+   scripts)"; same file also on the disk for study 252 (SOURCE.txt: downloaded 2026-12-10 by the project lead in a browser). Same release
+   as the report, other table: the sum over states is not the national estimate (suppressed cells, separate estimation).
+I3 (stand-in B): BLS OES national, May 2016, national_M2016_dl.xlsx, sha256 6b5fccf8713c56dc9d93176906c73598511250f0eca93a11bfc38614a315ab3a,
+   copy in the improvement folder of census row 1241, SOURCES.tsv "downloaded by a person". Nearby release, one year later.
+I4 (inputs as printed): the replacement weights of Table 2, page 19, and the 364,000 self-employed drivers, typed from the printed table
+   into inputs/printed_inputs.tsv (not in code/).
+
+GATE DECISION
+The report's release (national, May 2015) is not on the disk. Stand-ins A and B can only explain a miss; a result on them is never a
+match and never carries a level. The chain is built to take I1 by one argument; when I1 is downloaded in a browser, one command gives the
+result. Until then the level stays at 3. On I1: a match on both ends gives 6 (inputs as printed: weights and 364,000); a miss gives 5.
+
+CHOICES THE REPORT LEAVES OPEN
+C1 Employment column: TOT_EMP (the report says "# Total Jobs (BLS, May 2015)").
+C2 Rows: OCC_GROUP "detailed", the five codes of Table 1; national file area "U.S." (the national file has one area).
+C3 No rounding of products before the sum: Table 2's low total 2,196,940 equals the sum with 0.9 x 364,000 = 327,600 unrounded, while
+   the printed row shows 328,000 (read from the printed numbers only).
+C4 Stand-in A: sum of TOT_EMP over the 50 states and the District of Columbia (AREA codes 01 to 56), leaving out Puerto Rico, Guam and the
+   Virgin Islands, since the national estimate covers the 50 states and DC. Cells shown as "**" (suppressed) count as missing and are
+   reported by number.
+C5 Ends: the low end uses all low weights together, the high end all high weights, as Table 2 does.
+
+TESTS THAT MUST FAIL (planted errors, run on the printed Table 1 employment, the arithmetic step only)
+T1 Products rounded to tens before the sum: low end 2,197,340, not 2,196,940 -> must fail the exact check of Table 2.
+T2 Low and high weight of light truck drivers swapped -> must fail.
+T3 Self-employed drivers left out -> must fail.
+T4 Wrong code 53-3031 (driver/sales workers) in place of 53-3033 -> must fail the Table 1 check on any BLS file that has both codes.
+Pass test: printed Table 1 employment through our arithmetic gives 2,196,940 and 3,089,990 within 0.5.
+
+WHAT I HAD SEEN BEFORE THIS NOTE
+The printed Tables 1 and 2 and Box 1. The column headers and the first rows (Alabama totals, national all-occupations total of May 2016)
+of the two stand-in files. No value of the five codes in any BLS file.
+
+ADDED AFTER THE FREEZE (Mon Dec 28 23:30:46 PST 2026), before any BLS value of the five codes was seen
+The first run of the test on printed numbers only (Table 1 employment through our arithmetic) gave 2,196,942.0 and 3,089,990.0.
+I was wrong in C3 and T1: Table 2's low total 2,196,940 is the unrounded sum rounded to tens (2,196,942 -> 2,196,940), and the
+row sum of the printed rows (with 328,000) is 2,197,340. Corrections: (a) the exact Table 2 check on printed inputs compares our total
+rounded to tens with the printed total; (b) T1 becomes "the self-employed product rounded to the thousand as printed in its row
+(328,000) before the sum": total 2,197,342, which must fail (a). The Box 1 targets and the match rule are unchanged.

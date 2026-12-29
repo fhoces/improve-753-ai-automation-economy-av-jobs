@@ -1,0 +1,19 @@
+Table 1 employment 53-3021: ours 168,620, printed 168,620: passed (exact)
+Table 1 employment 53-3033: ours 826,510, printed 826,510: passed (exact)
+Table 1 employment 53-3032: ours 1,678,280, printed 1,678,280: passed (exact)
+Table 1 employment 53-3022: ours 505,560, printed 505,560: passed (exact)
+Table 1 employment 53-3041: ours 180,960, printed 180,960: passed (exact)
+Box 1 low end: ours 2.1969 million, printed 2.2 million: passed (4 percent band in, rounds to printed digit yes)
+Box 1 high end: ours 3.0900 million, printed 3.1 million: passed (4 percent band in, rounds to printed digit yes)
+Table 2 total low: ours 2,196,942, printed 2,196,940: passed (equal when rounded to tens)
+Table 2 total high: ours 3,089,990, printed 3,089,990: passed (equal when rounded to tens)
+diagnostic, stand-in A, 53-3021: state sum 164,060 over 51 areas, 1 suppressed; printed national 168,620; gap -4,560
+diagnostic, stand-in A, 53-3033: state sum 826,510 over 51 areas, 0 suppressed; printed national 826,510; gap +0
+diagnostic, stand-in A, 53-3032: state sum 1,678,280 over 51 areas, 0 suppressed; printed national 1,678,280; gap +0
+diagnostic, stand-in A, 53-3022: state sum 488,700 over 51 areas, 1 suppressed; printed national 505,560; gap -16,860
+diagnostic, stand-in A, 53-3041: state sum 180,990 over 51 areas, 0 suppressed; printed national 180,960; gap +30
+diagnostic, stand-in B, 53-3021: May 2016 169,680; printed May 2015 168,620
+diagnostic, stand-in B, 53-3033: May 2016 858,710; printed May 2015 826,510
+diagnostic, stand-in B, 53-3032: May 2016 1,704,520; printed May 2015 1,678,280
+diagnostic, stand-in B, 53-3022: May 2016 515,020; printed May 2015 505,560
+diagnostic, stand-in B, 53-3041: May 2016 188,860; printed May 2015 180,960

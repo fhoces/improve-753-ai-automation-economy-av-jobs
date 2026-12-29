@@ -1,0 +1,7 @@
+occ_code	occupation	weight_low	weight_high	employment_if_not_bls
+53-3021	Bus Drivers, Transit and Intercity	0.60	1.0	
+53-3033	Light Truck or Delivery Services Drivers	0.20	0.60	
+53-3032	Heavy and Tractor-Trailer Truck Drivers	0.80	1.0	
+53-3022	Bus Drivers, School or Special Client	0.30	0.40	
+53-3041	Taxi Drivers and Chauffeurs	0.60	1.0	
+N/A	Self-employed drivers	0.90	1.0	364000

@@ -1,0 +1,4 @@
+run	status	low	high	low_million	high_million
+national May 2015 (the report's release)	MAIN	2196942.0	3089990.0	2.1969	3.0900
+STAND-IN A: May 2015 state tables, sum over 50 states and DC	diagnostic only	2189166.0	3078716.0	2.1892	3.0787
+STAND-IN B: national May 2016	diagnostic only	2232588.0	3148294.0	2.2326	3.1483

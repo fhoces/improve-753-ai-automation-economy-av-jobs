@@ -1,0 +1,8 @@
+id	choice	option taken	place in the paper	why
+C1	employment column	TOT_EMP, national, detailed occupations	Table 1, page 18, "# Total Jobs (BLS, May 2015)"	the column the table names
+C2	occupations	the five SOC codes printed in Table 1	Table 1, page 18	printed by the authors
+C3	rounding	no rounding before the sum; the Table 2 check compares to the ten	Table 2, page 19	the printed total equals the unrounded sum rounded to tens (corrected after the freeze, dated line in log/frozen.txt)
+C4	stand-in A	sum over the 50 states and DC, territories left out, suppressed cells missing	not in the paper	diagnostic only, the national file of May 2015 is not on file
+C5	ends of the range	all low weights together, all high weights together	Table 2, page 19	as the table does
+C6	self-employed drivers	364,000 as printed, weights 0.90 and 1.0	Tables 1 and 2, footnote 30	the step from the cited papers to 364,000 is not described in full
+C7	weights	as printed, the authors' own judgments	Table 2, page 19, text above it	the report's assumptions

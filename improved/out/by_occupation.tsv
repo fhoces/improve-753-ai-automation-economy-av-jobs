@@ -1,0 +1,19 @@
+run	occ_code	occupation	employment	low	high
+national May 2015 (the report's release)	53-3021	Bus Drivers, Transit and Intercity	168620	101172.0	168620.0
+national May 2015 (the report's release)	53-3033	Light Truck or Delivery Services Drivers	826510	165302.0	495906.0
+national May 2015 (the report's release)	53-3032	Heavy and Tractor-Trailer Truck Drivers	1678280	1342624.0	1678280.0
+national May 2015 (the report's release)	53-3022	Bus Drivers, School or Special Client	505560	151668.0	202224.0
+national May 2015 (the report's release)	53-3041	Taxi Drivers and Chauffeurs	180960	108576.0	180960.0
+national May 2015 (the report's release)	N/A	Self-employed drivers	364000	327600.0	364000.0
+STAND-IN A: May 2015 state tables, sum over 50 states and DC	53-3021	Bus Drivers, Transit and Intercity	164060	98436.0	164060.0
+STAND-IN A: May 2015 state tables, sum over 50 states and DC	53-3033	Light Truck or Delivery Services Drivers	826510	165302.0	495906.0
+STAND-IN A: May 2015 state tables, sum over 50 states and DC	53-3032	Heavy and Tractor-Trailer Truck Drivers	1678280	1342624.0	1678280.0
+STAND-IN A: May 2015 state tables, sum over 50 states and DC	53-3022	Bus Drivers, School or Special Client	488700	146610.0	195480.0
+STAND-IN A: May 2015 state tables, sum over 50 states and DC	53-3041	Taxi Drivers and Chauffeurs	180990	108594.0	180990.0
+STAND-IN A: May 2015 state tables, sum over 50 states and DC	N/A	Self-employed drivers	364000	327600.0	364000.0
+STAND-IN B: national May 2016	53-3021	Bus Drivers, Transit and Intercity	169680	101808.0	169680.0
+STAND-IN B: national May 2016	53-3033	Light Truck or Delivery Services Drivers	858710	171742.0	515226.0
+STAND-IN B: national May 2016	53-3032	Heavy and Tractor-Trailer Truck Drivers	1704520	1363616.0	1704520.0
+STAND-IN B: national May 2016	53-3022	Bus Drivers, School or Special Client	515020	154506.0	206008.0
+STAND-IN B: national May 2016	53-3041	Taxi Drivers and Chauffeurs	188860	113316.0	188860.0
+STAND-IN B: national May 2016	N/A	Self-employed drivers	364000	327600.0	364000.0
