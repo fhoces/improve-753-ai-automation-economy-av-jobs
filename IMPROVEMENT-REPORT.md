@@ -5,8 +5,8 @@
 | Study | Artificial Intelligence, Automation, and the Economy |
 | Authors | Executive Office of the President (Council of Economic Advisers estimate in Box 1), 2016 |
 | Version used | The report of December 2016, copy marked "embargoed until 4:30 pm ET, December 20, 2016" |
-| Census score before | 3 of 7: method described in detail, with one step described briefly: the weights by occupation are printed as ranges and called judgments; no code or data published |
-| Census score after | 6 of 7: our code on the public BLS file the report names gives both ends of the range; marks "our code; public BLS data; inputs as printed (the weights and the 364,000 self-employed drivers)" |
+| Census score before | 2 of 6: method described in detail, with one step described briefly: the weights by occupation are printed as ranges and called judgments; no code or data published |
+| Census score after | 5 of 6: our code on the public BLS file the report names gives both ends of the range; marks "our code; public BLS data; inputs as printed (the weights and the 364,000 self-employed drivers)" |
 | Date | 28 December 2026 (build); 29 December 2026 (run on the BLS file and second check) |
 | Done by | Opus (build and a separate second check), under the census project's improvement protocol |
 | Cost | 3.26 dollars at API list prices: 1.37 for the searches, the code and its checks and 1.89 for the second check and this repository |
