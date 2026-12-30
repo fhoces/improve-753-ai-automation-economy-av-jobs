@@ -48,3 +48,7 @@ The diagnostics on the state tables of May 2015 and the national file of May 201
 
 ## 9. Files
 All in `improved/`: `code/chain.py` (the chain), `code/run_all.py` (one command), `test/test_chain.py` and `test/targets.tsv` (tests and the printed targets), `inputs/printed_inputs.tsv` (the replacement weights of Table 2 and the 364,000 self-employed drivers, typed from the report: inputs as printed), `inputs/SOURCES.tsv` (each input, its address and hash), `out/` (results, checks, choices and test output), `log/frozen.txt` (the note written before any result).
+
+## Note of 29 December 2026: the 10 percent match rule
+
+On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. The rules for a match stated in this file are those in force when it was written (within 4 percent, and in some cases rounding to the printed digits). Under the new rule the level of this study, 5 of 6, does not change.
